@@ -1,0 +1,105 @@
+## -----------------------------------------------------------------------
+## .gitignore for ECommerce Clean Code Architecture (.NET 10 / ASP.NET Core)
+## -----------------------------------------------------------------------
+
+# ── Build output ─────────────────────────────────────────────────────────
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+
+# ── Visual Studio / Rider ────────────────────────────────────────────────
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+.idea/
+*.DotSettings.user
+
+# ── NuGet ────────────────────────────────────────────────────────────────
+*.nupkg
+*.snupkg
+# NuGet Symbol Packages
+*.symbols.nupkg
+# The packages folder is restored by `dotnet restore`; do NOT commit it.
+packages/
+# NuGet lock file – commit this if you want deterministic restores across machines
+# packages.lock.json
+
+# ── .NET / MSBuild ───────────────────────────────────────────────────────
+project.lock.json
+project.fragment.lock.json
+artifacts/
+TestResults/
+
+# ── Entity Framework Core migrations temp files ──────────────────────────
+# Keep the Migrations/ folder itself; only exclude EF scaffolding temp output.
+efpt.*.json
+
+# ── Publish output ───────────────────────────────────────────────────────
+publish/
+**/publish/
+**/PublishProfiles/
+
+# ── Secrets & sensitive configuration ────────────────────────────────────
+# NEVER commit secrets. Use dotnet user-secrets or Azure Key Vault instead.
+appsettings.Development.json
+appsettings.Staging.json
+appsettings.Production.json
+secrets.json
+*.pfx
+*.pem
+*.key
+*.cer
+*.crt
+
+# ── Environment / docker ─────────────────────────────────────────────────
+.env
+.env.*
+docker-compose.override.yml
+
+# ── OS-generated files ───────────────────────────────────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+
+# ── Test coverage / benchmark output ─────────────────────────────────────
+coverage/
+*.coverage
+*.coveragexml
+BenchmarkDotNet.Artifacts/
+
+# ── Node / frontend tooling (if added later) ─────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+dist/
+.parcel-cache/
+
+# ── JetBrains Rider / ReSharper ──────────────────────────────────────────
+_ReSharper*/
+*.ReSharper
+*.resharper
+/TeamCity/
+
+# ── Temporary & backup files ─────────────────────────────────────────────
+*.tmp
+*.bak
+*.orig
+*.swp
+*~
